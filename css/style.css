@@ -1,0 +1,21 @@
+.paragrafy {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #faebd6;
+}
+.title {
+    text-align: left;
+    margin-bottom: 50px;
+    color: #ff0000;
+}
+.paragraf1 {
+    color: #a42423;
+    margin-bottom: 50px;
+    font-size: 20px;
+}
+.paragraf2 {
+    color: #00008F;
+    margin-bottom: 50px;
+    font-size: 20px;
+}
